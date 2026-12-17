@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mallela Obul Reddy | CSE Student &amp; Aspiring Software Developer</title>
+<meta name="description" content="Portfolio of Mallela Obul Reddy - B.Tech CSE student, aspiring software developer and data analytics enthusiast. Internships, projects and certifications.">
+<meta name="author" content="Mallela Obul Reddy">
+<meta name="theme-color" content="#050b1a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mallela Obul Reddy | Portfolio">
+<meta property="og:description" content="CSE student, aspiring software developer and data analytics enthusiast.">
+<meta property="og:image" content="assets/images/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mallela Obul Reddy | Portfolio">
+<meta name="twitter:image" content="assets/images/og-image.jpg">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="loader" aria-hidden="true"><div class="ld-ring"></div><p>MOR<span>.dev</span></p></div>
+<div id="progress" aria-hidden="true"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header id="nav">
+  <a href="#home" class="logo">MOR<span>.dev</span></a>
+  <nav aria-label="Primary"><ul id="menu"></ul></nav>
+  <div class="nav-r">
+    <button id="theme" aria-label="Toggle dark or light theme"></button>
+    <button id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-l">
+      <p class="eyebrow reveal">HELLO, WELCOME TO MY PORTFOLIO</p>
+      <h1 class="reveal" id="h1"></h1>
+      <p class="role reveal"><span id="typed"></span><b class="caret"></b></p>
+      <p class="lead reveal" id="heroIntro"></p>
+      <div class="btns reveal">
+        <a class="btn primary" href="#projects">Explore My Work</a>
+        <a class="btn ghost" id="dlResume" download>Download Resume</a>
+        <a class="btn ghost" href="#contact">Contact Me</a>
+      </div>
+      <div class="socials reveal" id="heroSocial"></div>
+    </div>
+    <div class="hero-r">
+      <div class="photo tilt" id="photo">
+        <div class="halo"></div>
+        <img id="heroImg" alt="Portrait of Mallela Obul Reddy" width="1000" height="1000" fetchpriority="high">
+        <span class="chip c1">Python</span><span class="chip c2">Java</span><span class="chip c3">SQL</span>
+        <span class="chip c4">HTML</span><span class="chip c5">JS</span><span class="chip c6">Git</span>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll" aria-label="Scroll to About"><i></i></a>
+</section>
+
+<section id="about"><div class="wrap">
+  <h2 class="sec reveal"><small>01</small>About Me</h2>
+  <div class="about-grid">
+    <div class="glass reveal">
+      <div class="about-top"><img id="aboutImg" alt="Mallela Obul Reddy thumbnail" width="84" height="84" loading="lazy"><div><h3 id="aboutName"></h3><p class="mut" id="aboutTitle"></p></div></div>
+      <p id="aboutSum"></p>
+      <h4>Technical Interests</h4><div class="tags" id="interests"></div>
+      <h4>Career Objective</h4><p id="objective"></p>
+      <h4>Languages</h4><p class="mut" id="langs"></p>
+    </div>
+    <div class="stats reveal" id="stats"></div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2 class="sec reveal"><small>02</small>Education</h2>
+  <div class="timeline" id="eduList"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2 class="sec reveal"><small>03</small>Technical Skills</h2>
+  <div class="grid3" id="skillGrid"></div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2 class="sec reveal"><small>04</small>Internship Experience</h2>
+  <div class="timeline" id="internList"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2 class="sec reveal"><small>05</small>Projects</h2>
+  <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
+  <div class="grid2" id="projGrid"></div>
+</div></section>
+
+<section id="certificates"><div class="wrap">
+  <h2 class="sec reveal"><small>06</small>Certifications &amp; Internship Proofs</h2>
+  <div class="grid4" id="certGrid"></div>
+</div></section>
+
+<section id="recommendation"><div class="wrap">
+  <h2 class="sec reveal"><small>07</small>Letter of Recommendation</h2>
+  <div class="glass lor reveal" id="lor"></div>
+</div></section>
+
+<section id="achievements"><div class="wrap">
+  <h2 class="sec reveal"><small>08</small>Achievements</h2>
+  <div class="grid4" id="achGrid"></div>
+</div></section>
+
+<section id="resume"><div class="wrap">
+  <h2 class="sec reveal"><small>09</small>Resume</h2>
+  <div class="glass reveal resume-box">
+    <div class="resume-info">
+      <h3>Mallela Obul Reddy - Resume</h3>
+      <p class="mut" id="resUpdated"></p>
+      <div class="btns"><a class="btn primary" id="resDl" download>Download Resume</a><a class="btn ghost" id="resView" target="_blank" rel="noopener">View Full Resume</a></div>
+    </div>
+    <iframe id="resFrame" title="Resume preview" loading="lazy"></iframe>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2 class="sec reveal"><small>10</small>Contact</h2>
+  <div class="contact-grid">
+    <div class="reveal"><p class="lead">Open to internships, collaborations and entry-level opportunities. Send me a message and I'll get back to you.</p><div class="clist" id="cList"></div></div>
+    <form id="form" class="glass reveal" novalidate>
+      <label>Name<input name="name" required autocomplete="name"><em></em></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"><em></em></label>
+      <label>Subject<input name="subject" required><em></em></label>
+      <label>Message<textarea name="message" rows="5" required></textarea><em></em></label>
+      <button class="btn primary" type="submit">Send Message</button>
+      <p id="formMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot"><p>&copy; <span id="yr"></span> Mallela Obul Reddy. All rights reserved.</p><div class="socials" id="footSocial"></div></div></footer>
+<button id="top" aria-label="Back to top">&#8593;</button>
+
+<div id="modal" role="dialog" aria-modal="true" aria-label="Document viewer" hidden>
+  <div class="m-bar"><strong id="mTitle"></strong><div><a id="mDl" class="btn ghost sm" download hidden>Download</a><button id="mClose" class="btn primary sm">Close</button></div></div>
+  <div class="m-body" id="mBody"></div>
+</div>
+<script src="config/portfolio-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
